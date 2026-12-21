@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="g2" cx="45%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0.28"/>
+      <stop offset="58%" stop-color="#0D1411" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#050807" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="cardGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g2)"/>
+  <g stroke="#10B981" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 200H800M0 400H800M0 600H800M0 800H800M200 0V1000M400 0V1000M600 0V1000"/>
+  </g>
+  <!-- Brand Guidelines Sheet -->
+  <rect x="92" y="130" width="616" height="740" rx="34" fill="#0B120F" stroke="rgba(16,185,129,0.4)" stroke-width="2.5"/>
+  <!-- Top brand hero card -->
+  <rect x="132" y="170" width="536" height="240" rx="26" fill="url(#cardGrad2)"/>
+  <circle cx="570" cy="240" r="88" fill="#00E676" fill-opacity="0.25"/>
+  <rect x="172" y="218" width="94" height="94" rx="26" fill="#050807" fill-opacity="0.9"/>
+  <circle cx="219" cy="265" r="24" stroke="#00E676" stroke-width="5"/>
+  <circle cx="219" cy="265" r="8" fill="#FFFFFF"/>
+  <text x="292" y="266" fill="#050807" font-family="Outfit, sans-serif" font-size="38" font-weight="800">BRAND</text>
+  <text x="292" y="302" fill="#050807" fill-opacity="0.72" font-family="Outfit, sans-serif" font-size="20" font-weight="600">IDENTITY SYSTEM</text>
+  <rect x="172" y="346" width="180" height="12" rx="6" fill="#050807" fill-opacity="0.28"/>
+  <!-- Color Palette Swatches -->
+  <text x="132" y="458" fill="#A1A1AA" font-family="Outfit, sans-serif" font-size="14" font-weight="600" letter-spacing="2">COLOR PALETTE</text>
+  <rect x="132" y="478" width="122" height="118" rx="20" fill="#050807" stroke="rgba(255,255,255,0.16)"/>
+  <rect x="270" y="478" width="122" height="118" rx="20" fill="#10B981"/>
+  <rect x="408" y="478" width="122" height="118" rx="20" fill="#00E676"/>
+  <rect x="546" y="478" width="122" height="118" rx="20" fill="#F4F4F5"/>
+  <text x="193" y="620" text-anchor="middle" fill="#A1A1AA" font-family="Outfit, sans-serif" font-size="13">#050807</text>
+  <text x="331" y="620" text-anchor="middle" fill="#10B981" font-family="Outfit, sans-serif" font-size="13">#10B981</text>
+  <text x="469" y="620" text-anchor="middle" fill="#00E676" font-family="Outfit, sans-serif" font-size="13">#00E676</text>
+  <text x="607" y="620" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="13">#F4F4F5</text>
+  <!-- Typography & Stationery -->
+  <rect x="132" y="654" width="256" height="170" rx="22" fill="#0F1915" stroke="rgba(16,185,129,0.25)"/>
+  <text x="164" y="728" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="68" font-weight="800">Aa</text>
+  <text x="164" y="762" fill="#00E676" font-family="Outfit, sans-serif" font-size="15" font-weight="600">Typography &amp; Grid</text>
+  <rect x="164" y="782" width="164" height="8" rx="4" fill="#A1A1AA" fill-opacity="0.4"/>
+  <rect x="164" y="798" width="118" height="8" rx="4" fill="#A1A1AA" fill-opacity="0.25"/>
+  <!-- Business card mockup -->
+  <rect x="412" y="654" width="256" height="170" rx="22" fill="#0F1915" stroke="rgba(16,185,129,0.25)"/>
+  <rect x="438" y="688" width="160" height="98" rx="14" fill="#050807" stroke="#10B981" stroke-width="1.5" transform="rotate(-6 518 737)"/>
+  <rect x="466" y="700" width="160" height="98" rx="14" fill="#10B981" transform="rotate(6 546 749)"/>
+  <circle cx="508" cy="738" r="14" fill="#050807" fill-opacity="0.9"/>
+  <rect x="534" y="732" width="66" height="8" rx="4" fill="#050807" fill-opacity="0.8"/>
+  <rect x="534" y="746" width="44" height="6" rx="3" fill="#050807" fill-opacity="0.5"/>
+  <!-- Tag Pill -->
+  <rect x="68" y="64" width="222" height="54" rx="27" fill="#0D1411" stroke="rgba(0,230,118,0.5)" stroke-width="1.5"/>
+  <text x="179" y="98" text-anchor="middle" fill="#00E676" font-family="Outfit, sans-serif" font-size="16" font-weight="700">BRANDING • 02</text>
+</svg>

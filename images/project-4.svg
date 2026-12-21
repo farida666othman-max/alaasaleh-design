@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="g4" cx="55%" cy="25%" r="65%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.34"/>
+      <stop offset="56%" stop-color="#0D1411" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#050807" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="area4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#00E676" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g4)"/>
+  <g stroke="#10B981" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 200H800M0 400H800M0 600H800M0 800H800M200 0V1000M400 0V1000M600 0V1000"/>
+  </g>
+  <!-- Dashboard Window -->
+  <rect x="76" y="138" width="648" height="724" rx="32" fill="#0B120F" stroke="rgba(16,185,129,0.42)" stroke-width="2.5"/>
+  <!-- Window Header -->
+  <circle cx="122" cy="182" r="7" fill="#10B981" fill-opacity="0.7"/>
+  <circle cx="146" cy="182" r="7" fill="#00E676" fill-opacity="0.45"/>
+  <circle cx="170" cy="182" r="7" fill="#FFFFFF" fill-opacity="0.2"/>
+  <rect x="206" y="170" width="230" height="24" rx="12" fill="#0F1915"/>
+  <text x="598" y="187" text-anchor="middle" fill="#00E676" font-family="Outfit, sans-serif" font-size="13" font-weight="700">ADS MANAGER • LIVE</text>
+  <!-- KPI Cards Row -->
+  <rect x="116" y="230" width="176" height="118" rx="20" fill="#0F1915" stroke="rgba(16,185,129,0.28)"/>
+  <text x="142" y="268" fill="#A1A1AA" font-family="Outfit, sans-serif" font-size="13" font-weight="600">ROAS</text>
+  <text x="142" y="316" fill="#00E676" font-family="Outfit, sans-serif" font-size="38" font-weight="800">4.8x</text>
+
+  <rect x="312" y="230" width="176" height="118" rx="20" fill="#0F1915" stroke="rgba(16,185,129,0.28)"/>
+  <text x="338" y="268" fill="#A1A1AA" font-family="Outfit, sans-serif" font-size="13" font-weight="600">LEADS</text>
+  <text x="338" y="316" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="38" font-weight="800">1,840</text>
+
+  <rect x="508" y="230" width="176" height="118" rx="20" fill="#0F1915" stroke="rgba(16,185,129,0.28)"/>
+  <text x="534" y="268" fill="#A1A1AA" font-family="Outfit, sans-serif" font-size="13" font-weight="600">CTR</text>
+  <text x="534" y="316" fill="#10B981" font-family="Outfit, sans-serif" font-size="38" font-weight="800">3.9%</text>
+  <!-- Chart Container -->
+  <rect x="116" y="380" width="568" height="270" rx="24" fill="#0F1915" stroke="rgba(16,185,129,0.24)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <path d="M148 440H652M148 498H652M148 556H652M148 614H652"/>
+  </g>
+  <path d="M148 592C210 584 242 534 300 540C358 546 392 480 452 490C512 500 564 432 652 422V614H148Z" fill="url(#area4)"/>
+  <path d="M148 592C210 584 242 534 300 540C358 546 392 480 452 490C512 500 564 432 652 422" stroke="#00E676" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="452" cy="490" r="8" fill="#00E676"/>
+  <circle cx="652" cy="422" r="10" fill="#FFFFFF" stroke="#00E676" stroke-width="4"/>
+  <!-- Platform Campaign Bars -->
+  <rect x="116" y="682" width="568" height="140" rx="22" fill="#0F1915" stroke="rgba(16,185,129,0.22)"/>
+  <text x="148" y="720" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="14" font-weight="600">Meta Ads</text>
+  <rect x="260" y="707" width="380" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="260" y="707" width="318" height="16" rx="8" fill="#00E676"/>
+
+  <text x="148" y="758" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="14" font-weight="600">TikTok Ads</text>
+  <rect x="260" y="745" width="380" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="260" y="745" width="256" height="16" rx="8" fill="#10B981"/>
+
+  <text x="148" y="796" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="14" font-weight="600">Snapchat</text>
+  <rect x="260" y="783" width="380" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="260" y="783" width="208" height="16" rx="8" fill="#34D399"/>
+</svg>

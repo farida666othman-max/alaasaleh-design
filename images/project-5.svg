@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="g5" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.34"/>
+      <stop offset="56%" stop-color="#0D1411" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#050807" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="uiGrad5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g5)"/>
+  <g stroke="#10B981" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 200H800M0 400H800M0 600H800M0 800H800M200 0V1000M400 0V1000M600 0V1000"/>
+  </g>
+  <!-- Browser Mockup -->
+  <rect x="74" y="132" width="652" height="580" rx="28" fill="#0A100D" stroke="rgba(16,185,129,0.42)" stroke-width="2.5"/>
+  <rect x="74" y="132" width="652" height="54" rx="28" fill="#0F1915"/>
+  <circle cx="116" cy="159" r="6" fill="#00E676"/>
+  <circle cx="136" cy="159" r="6" fill="#10B981" fill-opacity="0.6"/>
+  <circle cx="156" cy="159" r="6" fill="#FFFFFF" fill-opacity="0.25"/>
+  <rect x="202" y="147" width="388" height="24" rx="12" fill="#050807"/>
+  <!-- Navbar inside mockup -->
+  <rect x="116" y="216" width="90" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.9"/>
+  <circle cx="216" cy="223" r="4" fill="#00E676"/>
+  <rect x="444" y="218" width="54" height="9" rx="4.5" fill="#A1A1AA" fill-opacity="0.5"/>
+  <rect x="514" y="218" width="54" height="9" rx="4.5" fill="#A1A1AA" fill-opacity="0.5"/>
+  <rect x="588" y="209" width="94" height="28" rx="14" fill="#10B981"/>
+  <!-- Hero section inside mockup -->
+  <rect x="116" y="276" width="268" height="214" rx="20" fill="url(#uiGrad5)" stroke="rgba(16,185,129,0.35)"/>
+  <circle cx="250" cy="383" r="56" fill="#00E676" fill-opacity="0.22" stroke="#00E676" stroke-width="2"/>
+  <polygon points="250,348 282,402 218,402" fill="#00E676" fill-opacity="0.8"/>
+  <rect x="414" y="294" width="128" height="24" rx="12" fill="#10B981" fill-opacity="0.18" stroke="#10B981"/>
+  <rect x="414" y="338" width="260" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.95"/>
+  <rect x="414" y="370" width="212" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.95"/>
+  <rect x="414" y="408" width="248" height="10" rx="5" fill="#A1A1AA" fill-opacity="0.5"/>
+  <rect x="414" y="428" width="190" height="10" rx="5" fill="#A1A1AA" fill-opacity="0.35"/>
+  <rect x="414" y="454" width="132" height="36" rx="18" fill="#00E676"/>
+  <!-- 3 Feature cards inside mockup -->
+  <rect x="116" y="528" width="176" height="142" rx="18" fill="#0F1915" stroke="rgba(16,185,129,0.22)"/>
+  <circle cx="152" cy="566" r="16" fill="#10B981" fill-opacity="0.24"/>
+  <rect x="136" y="600" width="104" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.8"/>
+  <rect x="136" y="622" width="128" height="8" rx="4" fill="#A1A1AA" fill-opacity="0.4"/>
+  <rect x="136" y="638" width="90" height="8" rx="4" fill="#A1A1AA" fill-opacity="0.3"/>
+
+  <rect x="312" y="528" width="176" height="142" rx="18" fill="#0F1915" stroke="rgba(16,185,129,0.22)"/>
+  <circle cx="348" cy="566" r="16" fill="#00E676" fill-opacity="0.24"/>
+  <rect x="332" y="600" width="104" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.8"/>
+  <rect x="332" y="622" width="128" height="8" rx="4" fill="#A1A1AA" fill-opacity="0.4"/>
+  <rect x="332" y="638" width="90" height="8" rx="4" fill="#A1A1AA" fill-opacity="0.3"/>
+
+  <rect x="508" y="528" width="176" height="142" rx="18" fill="#0F1915" stroke="rgba(16,185,129,0.22)"/>
+  <circle cx="544" cy="566" r="16" fill="#10B981" fill-opacity="0.24"/>
+  <rect x="528" y="600" width="104" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.8"/>
+  <rect x="528" y="622" width="128" height="8" rx="4" fill="#A1A1AA" fill-opacity="0.4"/>
+  <rect x="528" y="638" width="90" height="8" rx="4" fill="#A1A1AA" fill-opacity="0.3"/>
+  <!-- Overlapping Mobile Responsive Mockup -->
+  <rect x="502" y="604" width="196" height="316" rx="30" fill="#050807" stroke="#00E676" stroke-width="2.5"/>
+  <rect x="522" y="628" width="156" height="114" rx="16" fill="#10B981" fill-opacity="0.22"/>
+  <rect x="522" y="760" width="124" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="522" y="782" width="152" height="9" rx="4.5" fill="#A1A1AA" fill-opacity="0.45"/>
+  <rect x="522" y="800" width="112" height="9" rx="4.5" fill="#A1A1AA" fill-opacity="0.32"/>
+  <rect x="522" y="832" width="156" height="36" rx="18" fill="#00E676"/>
+  <!-- Label -->
+  <rect x="108" y="768" width="276" height="72" rx="20" fill="#0D1411" stroke="rgba(16,185,129,0.45)" stroke-width="1.5"/>
+  <text x="246" y="799" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="18" font-weight="700">UI / WEB DESIGN</text>
+  <text x="246" y="822" text-anchor="middle" fill="#00E676" font-family="Outfit, sans-serif" font-size="13">RESPONSIVE LAYOUT</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="g6" cx="50%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0.32"/>
+      <stop offset="56%" stop-color="#0D1411" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#050807" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="bot6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E676"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g6)"/>
+  <g stroke="#10B981" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 200H800M0 400H800M0 600H800M0 800H800M200 0V1000M400 0V1000M600 0V1000"/>
+  </g>
+  <!-- AI Studio Frame -->
+  <rect x="116" y="108" width="568" height="784" rx="38" fill="#0A100D" stroke="rgba(16,185,129,0.45)" stroke-width="2.5"/>
+  <!-- Top Bar -->
+  <rect x="156" y="146" width="166" height="38" rx="19" fill="#0F1915" stroke="#00E676" stroke-width="1.2"/>
+  <text x="239" y="170" text-anchor="middle" fill="#00E676" font-family="Outfit, sans-serif" font-size="13" font-weight="700">AI CREATIVE LAB</text>
+  <circle cx="624" cy="165" r="10" fill="#10B981"/>
+  <!-- Main AI Generated Product Scene -->
+  <rect x="156" y="216" width="488" height="398" rx="28" fill="#0F1D17" stroke="rgba(0,230,118,0.32)"/>
+  <circle cx="400" cy="404" r="136" fill="#00E676" fill-opacity="0.14"/>
+  <ellipse cx="400" cy="528" rx="142" ry="26" fill="#00E676" fill-opacity="0.22"/>
+  <!-- Stylized luxury bottle / product silhouette -->
+  <rect x="336" y="316" width="128" height="202" rx="26" fill="#050807" stroke="url(#bot6)" stroke-width="4"/>
+  <rect x="366" y="268" width="68" height="48" rx="10" fill="url(#bot6)"/>
+  <rect x="358" y="370" width="84" height="86" rx="14" fill="#10B981" fill-opacity="0.18" stroke="#00E676" stroke-opacity="0.5"/>
+  <circle cx="400" cy="413" r="18" fill="#00E676" fill-opacity="0.8"/>
+  <!-- AI Sparkles -->
+  <path d="M236 278L244 298L264 306L244 314L236 334L228 314L208 306L228 298Z" fill="#00E676"/>
+  <path d="M558 292L563 305L576 310L563 315L558 328L553 315L540 310L553 305Z" fill="#10B981"/>
+  <path d="M540 472L547 488L563 495L547 502L540 518L533 502L517 495L533 488Z" fill="#FFFFFF" fill-opacity="0.8"/>
+  <!-- Prompt Input Box -->
+  <rect x="156" y="648" width="488" height="90" rx="22" fill="#0F1915" stroke="rgba(16,185,129,0.35)"/>
+  <rect x="186" y="676" width="320" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.72"/>
+  <rect x="186" y="700" width="224" height="9" rx="4.5" fill="#A1A1AA" fill-opacity="0.45"/>
+  <rect x="546" y="669" width="72" height="48" rx="16" fill="url(#bot6)"/>
+  <path d="M572 693H592M584 684L593 693L584 702" stroke="#050807" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Variation Thumbnails -->
+  <rect x="156" y="766" width="146" height="86" rx="16" fill="#10B981" fill-opacity="0.22" stroke="#00E676" stroke-width="2"/>
+  <rect x="327" y="766" width="146" height="86" rx="16" fill="#0F1915" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="498" y="766" width="146" height="86" rx="16" fill="#0F1915" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="229" cy="809" r="18" fill="#00E676" fill-opacity="0.5"/>
+  <circle cx="400" cy="809" r="18" fill="#10B981" fill-opacity="0.35"/>
+  <circle cx="571" cy="809" r="18" fill="#FFFFFF" fill-opacity="0.16"/>
+</svg>

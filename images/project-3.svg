@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="g3" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#0D1411" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#050807" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="ring3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E676"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g3)"/>
+  <g stroke="#10B981" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 200H800M0 400H800M0 600H800M0 800H800M200 0V1000M400 0V1000M600 0V1000"/>
+  </g>
+  <!-- Vertical Reel Frame -->
+  <rect x="190" y="88" width="420" height="824" rx="48" fill="#080D0B" stroke="url(#ring3)" stroke-width="3.5"/>
+  <!-- AI Sparkle Visual -->
+  <circle cx="400" cy="400" r="145" fill="#10B981" fill-opacity="0.14"/>
+  <circle cx="400" cy="400" r="108" stroke="#00E676" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="10 10"/>
+  <circle cx="400" cy="400" r="76" fill="#050807" fill-opacity="0.72" stroke="#10B981" stroke-width="2.5"/>
+  <!-- Play Icon -->
+  <polygon points="384,368 384,432 436,400" fill="#00E676"/>
+  <!-- Floating Sparkles -->
+  <path d="M298 258L306 278L326 286L306 294L298 314L290 294L270 286L290 278Z" fill="#00E676"/>
+  <path d="M510 510L515 524L529 529L515 534L510 548L505 534L491 529L505 524Z" fill="#10B981"/>
+  <!-- AI Badge Top -->
+  <rect x="226" y="132" width="136" height="40" rx="20" fill="#050807" fill-opacity="0.78" stroke="#00E676" stroke-width="1.5"/>
+  <circle cx="249" cy="152" r="5" fill="#00E676"/>
+  <text x="303" y="157" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="14" font-weight="700">AI REEL 4K</text>
+  <!-- Right Reel Actions -->
+  <g transform="translate(546, 560)">
+    <circle cx="18" cy="0" r="20" fill="#0D1411" fill-opacity="0.85" stroke="rgba(255,255,255,0.16)"/>
+    <path d="M18 -6C14 -12 6 -9 6 -1C6 7 18 13 18 13C18 13 30 7 30 -1C30 -9 22 -12 18 -6Z" fill="#00E676"/>
+    <circle cx="18" cy="64" r="20" fill="#0D1411" fill-opacity="0.85" stroke="rgba(255,255,255,0.16)"/>
+    <rect x="10" y="57" width="16" height="12" rx="4" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="18" cy="128" r="20" fill="#0D1411" fill-opacity="0.85" stroke="rgba(255,255,255,0.16)"/>
+    <path d="M11 130L25 121L21 137L17 131Z" fill="#FFFFFF"/>
+  </g>
+  <!-- Audio Waveform -->
+  <g fill="#00E676" fill-opacity="0.85">
+    <rect x="234" y="644" width="6" height="24" rx="3"/>
+    <rect x="248" y="632" width="6" height="48" rx="3"/>
+    <rect x="262" y="648" width="6" height="18" rx="3"/>
+    <rect x="276" y="624" width="6" height="62" rx="3"/>
+    <rect x="290" y="636" width="6" height="38" rx="3"/>
+    <rect x="304" y="642" width="6" height="28" rx="3"/>
+    <rect x="318" y="628" width="6" height="54" rx="3"/>
+    <rect x="332" y="640" width="6" height="32" rx="3"/>
+    <rect x="346" y="646" width="6" height="20" rx="3"/>
+    <rect x="360" y="634" width="6" height="42" rx="3"/>
+    <rect x="374" y="642" width="6" height="26" rx="3"/>
+    <rect x="388" y="648" width="6" height="16" rx="3"/>
+  </g>
+  <!-- Caption bars -->
+  <rect x="234" y="720" width="230" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="234" y="748" width="168" height="10" rx="5" fill="#A1A1AA" fill-opacity="0.65"/>
+  <!-- Timeline Bar -->
+  <rect x="234" y="794" width="332" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="234" y="794" width="214" height="6" rx="3" fill="#00E676"/>
+  <circle cx="448" cy="797" r="9" fill="#00E676"/>
+  <rect x="234" y="820" width="70" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.45"/>
+  <rect x="518" y="820" width="48" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.45"/>
+  <!-- Floating Metric -->
+  <rect x="58" y="218" width="206" height="72" rx="18" fill="#0D1411" fill-opacity="0.95" stroke="rgba(0,230,118,0.45)" stroke-width="1.5"/>
+  <text x="161" y="250" text-anchor="middle" fill="#00E676" font-family="Outfit, sans-serif" font-size="22" font-weight="700">120K+ Views</text>
+  <text x="161" y="274" text-anchor="middle" fill="#A1A1AA" font-family="Outfit, sans-serif" font-size="12">AI PROMO VIDEO</text>
+</svg>
